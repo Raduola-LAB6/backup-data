@@ -1,0 +1,37 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Lab Basis data",
+            "database": "demo",
+            "username": "postgrees",
+            "password": "12345"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "UTS Lab Basis Data",
+            "database": "uts_lab_basis_data",
+            "username": "postgres",
+            "password": "Raduola123!"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "tes",
+            "database": "tes",
+            "username": "postgres",
+            "password": "Raduola123!"
+        }
+    ]
+}
